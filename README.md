@@ -8,7 +8,7 @@ The analysis ignores rain, wind, and other comfort or safety factors. It focuses
 
 ## Background
 
-**Team Rynkeby** is a charity cycling project that raises money for children with serious illnesses. This repository looks at the 2026 **Team Espoo** route to Paris and asks how hot that same trip would likely have felt in different summers.
+[**Team Rynkeby**](https://www.team-rynkeby.com/) is a charity cycling project that raises money for children with serious illnesses. This repository looks at the 2026 **Team Espoo** route to Paris and asks how hot that same trip would likely have felt in different summers.
 
 ## Data
 
