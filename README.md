@@ -65,15 +65,15 @@ In short: this repo treats the Team Rynkeby route as fixed, moves the same ride 
 
 ### Full historical comparison (1985–2025)
 
-[Open the animation](outputs/1985-2025/animations/1985-2025_all-days_ride-hours_grid.mp4)
+[Open the GIF](outputs/1985-2025/animations/1985-2025_all-days_ride-hours_grid.gif) · [Open the MP4](outputs/1985-2025/animations/1985-2025_all-days_ride-hours_grid.mp4)
 
-<video src="outputs/1985-2025/animations/1985-2025_all-days_ride-hours_grid.mp4" controls width="100%"></video>
+![Full historical comparison](outputs/1985-2025/animations/1985-2025_all-days_ride-hours_grid.gif)
 
 ### Best vs worst years
 
-[Open the animation](outputs/best-vs-worst_1990-2004_vs_1989-2010/animations/2000_1990_1998_1996_2004_1991_1995_2010_2006_1989_best-vs-worst_heat-score_grid.mp4)
+[Open the GIF](outputs/best-vs-worst_1990-2004_vs_1989-2010/animations/2000_1990_1998_1996_2004_1991_1995_2010_2006_1989_best-vs-worst_heat-score_grid.gif) · [Open the MP4](outputs/best-vs-worst_1990-2004_vs_1989-2010/animations/2000_1990_1998_1996_2004_1991_1995_2010_2006_1989_best-vs-worst_heat-score_grid.mp4)
 
-<video src="outputs/best-vs-worst_1990-2004_vs_1989-2010/animations/2000_1990_1998_1996_2004_1991_1995_2010_2006_1989_best-vs-worst_heat-score_grid.mp4" controls width="100%"></video>
+![Best vs worst years](outputs/best-vs-worst_1990-2004_vs_1989-2010/animations/2000_1990_1998_1996_2004_1991_1995_2010_2006_1989_best-vs-worst_heat-score_grid.gif)
 
 ## Final remark
 
